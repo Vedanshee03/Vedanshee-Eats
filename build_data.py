@@ -201,6 +201,14 @@ MANUAL = {
     277: (40.761253, -73.994034, False),   # The Marshal - 628 10th Ave
     278: (40.760859, -73.997937, False),   # Romeo & Juliet Colombian Coffee - 555 W 42nd St
     279: (40.773425, -73.983490, False),   # Cafe Paradiso - Film at Lincoln Center
+    280: (40.737058, -73.995553, False),   # Mango Mango - Union Square (41 W 14th St)
+    281: (40.728501, -73.984272, False),   # The Vada Pav Project - pop-up at Nishaan (160 1st Ave)
+    282: (37.444779, -122.161583, False),  # Coupa Cafe - Ramona St, Palo Alto
+    283: (37.450845, -122.185399, False),  # Mademoiselle Colette - Menlo Park
+    284: (38.915774, -77.032443, False),   # Malai - 1407 T St NW, DC
+    285: (40.759492, -73.993315, False),   # Little Pie Company - 424 W 43rd St
+    286: (40.703618, -73.991654, False),   # Chaat Dog - Time Out Market, 55 Water St
+    287: (40.671146, -73.984348, False),   # Pangat - 369 5th Ave, Park Slope
 }
 
 GOOGLE_QUERIES = {
@@ -226,6 +234,11 @@ GOOGLE_QUERIES = {
     277: "The Marshal, 628 10th Ave, New York, NY 10036",
     278: "Romeo & Juliet Colombian Coffee, 555 W 42nd St, New York, NY 10036",
     279: "Cafe Paradiso, 144 W 65th St, New York, NY 10023",
+    280: "Mango Mango Dessert, 41 W 14th St, New York, NY 10011",
+    281: "The Vada Pav Project at Nishaan, 160 1st Ave, New York, NY 10009",
+    285: "Little Pie Company, 424 W 43rd St, New York, NY 10036",
+    286: "Chaat Dog, Time Out Market, 55 Water St, Brooklyn, NY 11201",
+    287: "Pangat, 369 5th Ave, Brooklyn, NY 11215",
 }
 
 with open("geocoded.json") as f:

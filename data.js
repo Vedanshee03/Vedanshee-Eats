@@ -3336,5 +3336,101 @@ const PLACES = [
     "lat": 40.773425,
     "lng": -73.98349,
     "approx": false
+  },
+  {
+    "id": 279,
+    "name": "Mango Mango Dessert",
+    "cuisine": "Mango Desserts",
+    "category": "Dessert",
+    "region": "nyc",
+    "location": "Union Square, New York City",
+    "mapQuery": "Mango Mango Dessert, 41 W 14th St, New York, NY 10011",
+    "lat": 40.737058,
+    "lng": -73.995553,
+    "approx": false
+  },
+  {
+    "id": 280,
+    "name": "The Vada Pav Project",
+    "cuisine": "Mumbai Vada Pav (pop-up at Nishaan)",
+    "category": "Street Food",
+    "region": "nyc",
+    "location": "East Village, New York City",
+    "mapQuery": "The Vada Pav Project at Nishaan, 160 1st Ave, New York, NY 10009",
+    "lat": 40.728501,
+    "lng": -73.984272,
+    "approx": false
+  },
+  {
+    "id": 281,
+    "name": "Coupa Café",
+    "cuisine": "Coffee / Cafe",
+    "category": "Coffee",
+    "region": "sf",
+    "location": "Downtown Palo Alto, California",
+    "mapQuery": "Coupa Cafe, 538 Ramona St, Palo Alto, CA 94301",
+    "lat": 37.444779,
+    "lng": -122.161583,
+    "approx": false
+  },
+  {
+    "id": 282,
+    "name": "Mademoiselle Colette",
+    "cuisine": "French Pastry",
+    "category": "Bakery",
+    "region": "sf",
+    "location": "Downtown Menlo Park, California",
+    "mapQuery": "Mademoiselle Colette, 816 Santa Cruz Ave, Menlo Park, CA 94025",
+    "lat": 37.450845,
+    "lng": -122.185399,
+    "approx": false
+  },
+  {
+    "id": 283,
+    "name": "Malai",
+    "cuisine": "South Asian-Inspired Ice Cream",
+    "category": "Dessert",
+    "region": "dc",
+    "location": "Shaw, Washington, DC",
+    "mapQuery": "Malai, 1407 T St NW, Washington, DC 20009",
+    "lat": 38.915774,
+    "lng": -77.032443,
+    "approx": false
+  },
+  {
+    "id": 284,
+    "name": "Little Pie Company",
+    "cuisine": "Pie Shop",
+    "category": "Bakery",
+    "region": "nyc",
+    "location": "Hell's Kitchen, New York City",
+    "mapQuery": "Little Pie Company, 424 W 43rd St, New York, NY 10036",
+    "lat": 40.759492,
+    "lng": -73.993315,
+    "approx": false
+  },
+  {
+    "id": 285,
+    "name": "Chaat Dog",
+    "cuisine": "Desi-American Hot Dog",
+    "category": "Street Food",
+    "region": "nyc",
+    "location": "Time Out Market, DUMBO, Brooklyn",
+    "mapQuery": "Chaat Dog, Time Out Market, 55 Water St, Brooklyn, NY 11201",
+    "lat": 40.703618,
+    "lng": -73.991654,
+    "approx": false
+  },
+  {
+    "id": 286,
+    "name": "Pangat",
+    "cuisine": "Indian",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Park Slope, Brooklyn",
+    "mapQuery": "Pangat, 369 5th Ave, Brooklyn, NY 11215",
+    "lat": 40.671146,
+    "lng": -73.984348,
+    "approx": false
   }
 ];

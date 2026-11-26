@@ -276,5 +276,13 @@
   {"id": 276, "name": "Van Leeuwen Ice Cream", "cuisine": "Ice Cream", "category": "Dessert", "region": "nyc", "location": "Rockefeller Center, New York City", "query": "Van Leeuwen Ice Cream, 1250 6th Ave, New York, NY 10020"},
   {"id": 277, "name": "The Marshal", "cuisine": "Farm-to-Table New American", "category": "Restaurant", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "The Marshal, 628 10th Ave, New York, NY 10036"},
   {"id": 278, "name": "Romeo & Juliet Colombian Coffee", "cuisine": "Colombian Coffee", "category": "Coffee", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Romeo & Juliet Colombian Coffee, 555 W 42nd St, New York, NY 10036"},
-  {"id": 279, "name": "Café Paradiso", "cuisine": "Italian Cafe", "category": "Cafe", "region": "nyc", "location": "Lincoln Center, Upper West Side, New York City", "query": "Cafe Paradiso, 144 W 65th St, New York, NY 10023"}
+  {"id": 279, "name": "Café Paradiso", "cuisine": "Italian Cafe", "category": "Cafe", "region": "nyc", "location": "Lincoln Center, Upper West Side, New York City", "query": "Cafe Paradiso, 144 W 65th St, New York, NY 10023"},
+  {"id": 280, "name": "Mango Mango Dessert", "cuisine": "Mango Desserts", "category": "Dessert", "region": "nyc", "location": "Union Square, New York City", "query": "Mango Mango Dessert, 41 W 14th St, New York, NY 10011"},
+  {"id": 281, "name": "The Vada Pav Project", "cuisine": "Mumbai Vada Pav (pop-up at Nishaan)", "category": "Street Food", "region": "nyc", "location": "East Village, New York City", "query": "The Vada Pav Project at Nishaan, 160 1st Ave, New York, NY 10009"},
+  {"id": 282, "name": "Coupa Café", "cuisine": "Coffee / Cafe", "category": "Coffee", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Coupa Cafe, 538 Ramona St, Palo Alto, CA 94301"},
+  {"id": 283, "name": "Mademoiselle Colette", "cuisine": "French Pastry", "category": "Bakery", "region": "sf", "location": "Downtown Menlo Park, California", "query": "Mademoiselle Colette, 816 Santa Cruz Ave, Menlo Park, CA 94025"},
+  {"id": 284, "name": "Malai", "cuisine": "South Asian-Inspired Ice Cream", "category": "Dessert", "region": "dc", "location": "Shaw, Washington, DC", "query": "Malai, 1407 T St NW, Washington, DC 20009"},
+  {"id": 285, "name": "Little Pie Company", "cuisine": "Pie Shop", "category": "Bakery", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Little Pie Company, 424 W 43rd St, New York, NY 10036"},
+  {"id": 286, "name": "Chaat Dog", "cuisine": "Desi-American Hot Dog", "category": "Street Food", "region": "nyc", "location": "Time Out Market, DUMBO, Brooklyn", "query": "Chaat Dog, Time Out Market, 55 Water St, Brooklyn, NY 11201"},
+  {"id": 287, "name": "Pangat", "cuisine": "Indian", "category": "Restaurant", "region": "nyc", "location": "Park Slope, Brooklyn", "query": "Pangat, 369 5th Ave, Brooklyn, NY 11215"}
 ]
