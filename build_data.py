@@ -209,6 +209,9 @@ MANUAL = {
     285: (40.759492, -73.993315, False),   # Little Pie Company - 424 W 43rd St
     286: (40.703618, -73.991654, False),   # Chaat Dog - Time Out Market, 55 Water St
     287: (40.671146, -73.984348, False),   # Pangat - 369 5th Ave, Park Slope
+    288: (37.783096, -122.408854, False),  # Oklava - Saluhall at 945 Market St
+    289: (37.443123, -122.169781, False),  # WestCoast Bowls - Stanford Shopping Center
+    290: (37.446091, -122.161065, False),  # Curry Pizza House - 320 University Ave
 }
 
 GOOGLE_QUERIES = {

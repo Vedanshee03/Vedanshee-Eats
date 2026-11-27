@@ -3432,5 +3432,41 @@ const PLACES = [
     "lat": 40.671146,
     "lng": -73.984348,
     "approx": false
+  },
+  {
+    "id": 287,
+    "name": "Oklava",
+    "cuisine": "Turkish / Mediterranean Cafe",
+    "category": "Cafe",
+    "region": "sf",
+    "location": "Saluhall, SoMa, San Francisco",
+    "mapQuery": "Oklava Cafe, 945 Market St, San Francisco, CA 94103",
+    "lat": 37.783096,
+    "lng": -122.408854,
+    "approx": false
+  },
+  {
+    "id": 288,
+    "name": "WestCoast Bowls",
+    "cuisine": "Seafood Bowls / Asian Fusion",
+    "category": "Fast Casual",
+    "region": "sf",
+    "location": "Stanford Shopping Center, Palo Alto, California",
+    "mapQuery": "WestCoast Bowls, 711 Stanford Shopping Center, Palo Alto, CA 94304",
+    "lat": 37.443123,
+    "lng": -122.169781,
+    "approx": false
+  },
+  {
+    "id": 289,
+    "name": "Curry Pizza House",
+    "cuisine": "Indian-Inspired Pizza",
+    "category": "Pizza",
+    "region": "sf",
+    "location": "Downtown Palo Alto, California",
+    "mapQuery": "Curry Pizza House, 320 University Ave, Palo Alto, CA 94301",
+    "lat": 37.446091,
+    "lng": -122.161065,
+    "approx": false
   }
 ];
