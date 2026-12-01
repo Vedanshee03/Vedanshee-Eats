@@ -3552,5 +3552,17 @@ const PLACES = [
     "lat": 37.4439,
     "lng": -122.1704,
     "approx": true
+  },
+  {
+    "id": 297,
+    "name": "Peet's Coffee",
+    "cuisine": "Coffee & Tea",
+    "category": "Coffee",
+    "region": "sf",
+    "location": "Homestead Crossing, Cupertino, California",
+    "mapQuery": "Peet's Coffee, 22350 Homestead Rd, Cupertino, CA 95014",
+    "lat": 37.33731,
+    "lng": -122.0662,
+    "approx": false
   }
 ];

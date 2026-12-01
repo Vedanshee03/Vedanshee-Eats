@@ -294,5 +294,6 @@
   {"id": 294, "name": "Pizza My Heart", "cuisine": "California Pizza", "category": "Pizza", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Pizza My Heart, 220 University Ave, Palo Alto, CA 94301"},
   {"id": 295, "name": "Anton SV Pâtisserie", "cuisine": "Mille Crêpe Cakes / Pastries", "category": "Bakery", "region": "sf", "location": "Stanford Shopping Center, Palo Alto, California", "query": "Anton SV Patisserie, 660 Stanford Shopping Center, Palo Alto, CA 94304"},
   {"id": 296, "name": "Khazana by Chef Sanjeev Kapoor", "cuisine": "Modern Indian", "category": "Restaurant", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Khazana by Chef Sanjeev Kapoor, 339 University Ave, Palo Alto, CA 94301"},
-  {"id": 297, "name": "True Food Kitchen", "cuisine": "Healthy American", "category": "Restaurant", "region": "sf", "location": "Stanford Shopping Center, Palo Alto, California", "query": "True Food Kitchen, 180 El Camino Real Ste 1140, Palo Alto, CA 94304"}
+  {"id": 297, "name": "True Food Kitchen", "cuisine": "Healthy American", "category": "Restaurant", "region": "sf", "location": "Stanford Shopping Center, Palo Alto, California", "query": "True Food Kitchen, 180 El Camino Real Ste 1140, Palo Alto, CA 94304"},
+  {"id": 298, "name": "Peet's Coffee", "cuisine": "Coffee & Tea", "category": "Coffee", "region": "sf", "location": "Homestead Crossing, Cupertino, California", "query": "Peet's Coffee, 22350 Homestead Rd, Cupertino, CA 95014"}
 ]
