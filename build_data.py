@@ -218,6 +218,7 @@ MANUAL = {
     294: (37.444829, -122.162314, False),  # Pizza My Heart - 220 University Ave
     295: (37.443778, -122.169197, False),  # Anton SV Patisserie - 660 Stanford Shopping Center
     296: (37.446551, -122.161322, False),  # Khazana - 339 University Ave
+    297: (37.443900, -122.170400, True),   # True Food Kitchen - Stanford Shopping Center, 180 El Camino Real (approx)
 }
 
 GOOGLE_QUERIES = {

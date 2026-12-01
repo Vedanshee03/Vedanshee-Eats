@@ -3540,5 +3540,17 @@ const PLACES = [
     "lat": 37.446551,
     "lng": -122.161322,
     "approx": false
+  },
+  {
+    "id": 296,
+    "name": "True Food Kitchen",
+    "cuisine": "Healthy American",
+    "category": "Restaurant",
+    "region": "sf",
+    "location": "Stanford Shopping Center, Palo Alto, California",
+    "mapQuery": "True Food Kitchen, 180 El Camino Real Ste 1140, Palo Alto, CA 94304",
+    "lat": 37.4439,
+    "lng": -122.1704,
+    "approx": true
   }
 ];
