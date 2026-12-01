@@ -287,5 +287,11 @@
   {"id": 287, "name": "Pangat", "cuisine": "Indian", "category": "Restaurant", "region": "nyc", "location": "Park Slope, Brooklyn", "query": "Pangat, 369 5th Ave, Brooklyn, NY 11215"},
   {"id": 288, "name": "Oklava", "cuisine": "Turkish / Mediterranean Cafe", "category": "Cafe", "region": "sf", "location": "Saluhall, SoMa, San Francisco", "query": "Oklava Cafe, 945 Market St, San Francisco, CA 94103"},
   {"id": 289, "name": "WestCoast Bowls", "cuisine": "Seafood Bowls / Asian Fusion", "category": "Fast Casual", "region": "sf", "location": "Stanford Shopping Center, Palo Alto, California", "query": "WestCoast Bowls, 711 Stanford Shopping Center, Palo Alto, CA 94304"},
-  {"id": 290, "name": "Curry Pizza House", "cuisine": "Indian-Inspired Pizza", "category": "Pizza", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Curry Pizza House, 320 University Ave, Palo Alto, CA 94301"}
+  {"id": 290, "name": "Curry Pizza House", "cuisine": "Indian-Inspired Pizza", "category": "Pizza", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Curry Pizza House, 320 University Ave, Palo Alto, CA 94301"},
+  {"id": 291, "name": "Yummy Future", "cuisine": "Coffee & Matcha (robot barista)", "category": "Coffee", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Yummy Future, 170 University Ave, Palo Alto, CA 94301"},
+  {"id": 292, "name": "Phin Cafe", "cuisine": "Vietnamese Coffee", "category": "Coffee", "region": "sf", "location": "Cupertino area, California", "query": "Phin Cafe, 6180 Bollinger Rd, San Jose, CA 95129"},
+  {"id": 293, "name": "SOHN", "cuisine": "Korean American-Inspired Cafe", "category": "Cafe", "region": "sf", "location": "Dogpatch, San Francisco", "query": "SOHN, 2535 3rd St, San Francisco, CA 94107"},
+  {"id": 294, "name": "Pizza My Heart", "cuisine": "California Pizza", "category": "Pizza", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Pizza My Heart, 220 University Ave, Palo Alto, CA 94301"},
+  {"id": 295, "name": "Anton SV Pâtisserie", "cuisine": "Mille Crêpe Cakes / Pastries", "category": "Bakery", "region": "sf", "location": "Stanford Shopping Center, Palo Alto, California", "query": "Anton SV Patisserie, 660 Stanford Shopping Center, Palo Alto, CA 94304"},
+  {"id": 296, "name": "Khazana by Chef Sanjeev Kapoor", "cuisine": "Modern Indian", "category": "Restaurant", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Khazana by Chef Sanjeev Kapoor, 339 University Ave, Palo Alto, CA 94301"}
 ]

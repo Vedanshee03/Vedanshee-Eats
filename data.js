@@ -3468,5 +3468,77 @@ const PLACES = [
     "lat": 37.446091,
     "lng": -122.161065,
     "approx": false
+  },
+  {
+    "id": 290,
+    "name": "Yummy Future",
+    "cuisine": "Coffee & Matcha (robot barista)",
+    "category": "Coffee",
+    "region": "sf",
+    "location": "Downtown Palo Alto, California",
+    "mapQuery": "Yummy Future, 170 University Ave, Palo Alto, CA 94301",
+    "lat": 37.444277,
+    "lng": -122.162797,
+    "approx": false
+  },
+  {
+    "id": 291,
+    "name": "Phin Cafe",
+    "cuisine": "Vietnamese Coffee",
+    "category": "Coffee",
+    "region": "sf",
+    "location": "Cupertino area, California",
+    "mapQuery": "Phin Cafe, 6180 Bollinger Rd, San Jose, CA 95129",
+    "lat": 37.308844,
+    "lng": -122.013452,
+    "approx": false
+  },
+  {
+    "id": 292,
+    "name": "SOHN",
+    "cuisine": "Korean American-Inspired Cafe",
+    "category": "Cafe",
+    "region": "sf",
+    "location": "Dogpatch, San Francisco",
+    "mapQuery": "SOHN, 2535 3rd St, San Francisco, CA 94107",
+    "lat": 37.757324,
+    "lng": -122.38794,
+    "approx": false
+  },
+  {
+    "id": 293,
+    "name": "Pizza My Heart",
+    "cuisine": "California Pizza",
+    "category": "Pizza",
+    "region": "sf",
+    "location": "Downtown Palo Alto, California",
+    "mapQuery": "Pizza My Heart, 220 University Ave, Palo Alto, CA 94301",
+    "lat": 37.444829,
+    "lng": -122.162314,
+    "approx": false
+  },
+  {
+    "id": 294,
+    "name": "Anton SV Pâtisserie",
+    "cuisine": "Mille Crêpe Cakes / Pastries",
+    "category": "Bakery",
+    "region": "sf",
+    "location": "Stanford Shopping Center, Palo Alto, California",
+    "mapQuery": "Anton SV Patisserie, 660 Stanford Shopping Center, Palo Alto, CA 94304",
+    "lat": 37.443778,
+    "lng": -122.169197,
+    "approx": false
+  },
+  {
+    "id": 295,
+    "name": "Khazana by Chef Sanjeev Kapoor",
+    "cuisine": "Modern Indian",
+    "category": "Restaurant",
+    "region": "sf",
+    "location": "Downtown Palo Alto, California",
+    "mapQuery": "Khazana by Chef Sanjeev Kapoor, 339 University Ave, Palo Alto, CA 94301",
+    "lat": 37.446551,
+    "lng": -122.161322,
+    "approx": false
   }
 ];

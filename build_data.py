@@ -212,6 +212,12 @@ MANUAL = {
     288: (37.783096, -122.408854, False),  # Oklava - Saluhall at 945 Market St
     289: (37.443123, -122.169781, False),  # WestCoast Bowls - Stanford Shopping Center
     290: (37.446091, -122.161065, False),  # Curry Pizza House - 320 University Ave
+    291: (37.444277, -122.162797, False),  # Yummy Future - 170 University Ave
+    292: (37.308844, -122.013452, False),  # Phin Cafe - 6180 Bollinger Rd (Cupertino area)
+    293: (37.757324, -122.387940, False),  # SOHN - 2535 3rd St, Dogpatch
+    294: (37.444829, -122.162314, False),  # Pizza My Heart - 220 University Ave
+    295: (37.443778, -122.169197, False),  # Anton SV Patisserie - 660 Stanford Shopping Center
+    296: (37.446551, -122.161322, False),  # Khazana - 339 University Ave
 }
 
 GOOGLE_QUERIES = {
