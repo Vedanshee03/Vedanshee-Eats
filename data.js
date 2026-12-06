@@ -3588,5 +3588,17 @@ const PLACES = [
     "lat": 37.292731,
     "lng": -121.988765,
     "approx": false
+  },
+  {
+    "id": 300,
+    "name": "Dream Talk",
+    "cuisine": "Coffee",
+    "category": "Coffee",
+    "region": "nyc",
+    "location": "Hell's Kitchen, New York City",
+    "mapQuery": "Dream Talk, 453 W 54th St, New York, NY 10019",
+    "lat": 40.767139,
+    "lng": -73.989604,
+    "approx": false
   }
 ];

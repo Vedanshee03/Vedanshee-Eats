@@ -297,5 +297,6 @@
   {"id": 297, "name": "True Food Kitchen", "cuisine": "Healthy American", "category": "Restaurant", "region": "sf", "location": "Stanford Shopping Center, Palo Alto, California", "query": "True Food Kitchen, 180 El Camino Real Ste 1140, Palo Alto, CA 94304"},
   {"id": 298, "name": "Peet's Coffee", "cuisine": "Coffee & Tea", "category": "Coffee", "region": "sf", "location": "Homestead Crossing, Cupertino, California", "query": "Peet's Coffee, 22350 Homestead Rd, Cupertino, CA 95014"},
   {"id": 299, "name": "Haidilao Hot Pot", "cuisine": "Sichuan Hot Pot", "category": "Restaurant", "region": "sf", "location": "Main Street Cupertino, California", "query": "Haidilao Hot Pot, 19409 Stevens Creek Blvd Ste 100, Cupertino, CA 95014"},
-  {"id": 300, "name": "Himalayan Magic Masala", "cuisine": "Indian / Nepalese", "category": "Restaurant", "region": "sf", "location": "Westgate Center, San Jose, California", "query": "Himalayan Magic Masala, 1600 Saratoga Ave #203, San Jose, CA 95129"}
+  {"id": 300, "name": "Himalayan Magic Masala", "cuisine": "Indian / Nepalese", "category": "Restaurant", "region": "sf", "location": "Westgate Center, San Jose, California", "query": "Himalayan Magic Masala, 1600 Saratoga Ave #203, San Jose, CA 95129"},
+  {"id": 301, "name": "Dream Talk", "cuisine": "Coffee", "category": "Coffee", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Dream Talk, 453 W 54th St, New York, NY 10019"}
 ]
