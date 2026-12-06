@@ -3612,5 +3612,29 @@ const PLACES = [
     "lat": 40.747687,
     "lng": -73.986487,
     "approx": false
+  },
+  {
+    "id": 302,
+    "name": "Bacio di Latte",
+    "cuisine": "Italian Gelato",
+    "category": "Dessert",
+    "region": "sf",
+    "location": "Stanford Shopping Center, Palo Alto, California",
+    "mapQuery": "Bacio di Latte, 660 Stanford Shopping Center #11A, Palo Alto, CA 94304",
+    "lat": 37.444285,
+    "lng": -122.170791,
+    "approx": false
+  },
+  {
+    "id": 303,
+    "name": "Local Union 271",
+    "cuisine": "American",
+    "category": "Restaurant",
+    "region": "sf",
+    "location": "Downtown Palo Alto, California",
+    "mapQuery": "Local Union 271, 271 University Ave, Palo Alto, CA 94301",
+    "lat": 37.445803,
+    "lng": -122.162109,
+    "approx": false
   }
 ];

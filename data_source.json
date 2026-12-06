@@ -299,5 +299,7 @@
   {"id": 299, "name": "Haidilao Hot Pot", "cuisine": "Sichuan Hot Pot", "category": "Restaurant", "region": "sf", "location": "Main Street Cupertino, California", "query": "Haidilao Hot Pot, 19409 Stevens Creek Blvd Ste 100, Cupertino, CA 95014"},
   {"id": 300, "name": "Himalayan Magic Masala", "cuisine": "Indian / Nepalese", "category": "Restaurant", "region": "sf", "location": "Westgate Center, San Jose, California", "query": "Himalayan Magic Masala, 1600 Saratoga Ave #203, San Jose, CA 95129"},
   {"id": 301, "name": "Dream Talk", "cuisine": "Coffee", "category": "Coffee", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Dream Talk, 453 W 54th St, New York, NY 10019"},
-  {"id": 302, "name": "Grace Street", "cuisine": "Korean Dessert Cafe", "category": "Cafe", "region": "nyc", "location": "Koreatown, New York City", "query": "Grace Street, 17 W 32nd St, New York, NY 10001"}
+  {"id": 302, "name": "Grace Street", "cuisine": "Korean Dessert Cafe", "category": "Cafe", "region": "nyc", "location": "Koreatown, New York City", "query": "Grace Street, 17 W 32nd St, New York, NY 10001"},
+  {"id": 303, "name": "Bacio di Latte", "cuisine": "Italian Gelato", "category": "Dessert", "region": "sf", "location": "Stanford Shopping Center, Palo Alto, California", "query": "Bacio di Latte, 660 Stanford Shopping Center #11A, Palo Alto, CA 94304"},
+  {"id": 304, "name": "Local Union 271", "cuisine": "American", "category": "Restaurant", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Local Union 271, 271 University Ave, Palo Alto, CA 94301"}
 ]

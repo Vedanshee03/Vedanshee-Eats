@@ -224,6 +224,8 @@ MANUAL = {
     300: (37.292731, -121.988765, False),  # Himalayan Magic Masala - Westgate Center, San Jose
     301: (40.767139, -73.989604, False),   # Dream Talk - 453 W 54th St
     302: (40.747687, -73.986487, False),   # Grace Street - Koreatown (17 W 32nd St)
+    303: (37.444285, -122.170791, False),  # Bacio di Latte - Stanford Shopping Center #11A (offset from Anton)
+    304: (37.445803, -122.162109, False),  # Local Union 271 - 271 University Ave, Palo Alto
 }
 
 GOOGLE_QUERIES = {
