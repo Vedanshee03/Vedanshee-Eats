@@ -220,6 +220,8 @@ MANUAL = {
     296: (37.446551, -122.161322, False),  # Khazana - 339 University Ave
     297: (37.443900, -122.170400, True),   # True Food Kitchen - Stanford Shopping Center, 180 El Camino Real (approx)
     298: (37.337310, -122.066200, False),  # Peet's Coffee - 22350 Homestead Rd, Cupertino
+    299: (37.323785, -122.009201, False),  # Haidilao Hot Pot - 19409 Stevens Creek Blvd, Cupertino
+    300: (37.292731, -121.988765, False),  # Himalayan Magic Masala - Westgate Center, San Jose
 }
 
 GOOGLE_QUERIES = {

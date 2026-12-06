@@ -3564,5 +3564,29 @@ const PLACES = [
     "lat": 37.33731,
     "lng": -122.0662,
     "approx": false
+  },
+  {
+    "id": 298,
+    "name": "Haidilao Hot Pot",
+    "cuisine": "Sichuan Hot Pot",
+    "category": "Restaurant",
+    "region": "sf",
+    "location": "Main Street Cupertino, California",
+    "mapQuery": "Haidilao Hot Pot, 19409 Stevens Creek Blvd Ste 100, Cupertino, CA 95014",
+    "lat": 37.323785,
+    "lng": -122.009201,
+    "approx": false
+  },
+  {
+    "id": 299,
+    "name": "Himalayan Magic Masala",
+    "cuisine": "Indian / Nepalese",
+    "category": "Restaurant",
+    "region": "sf",
+    "location": "Westgate Center, San Jose, California",
+    "mapQuery": "Himalayan Magic Masala, 1600 Saratoga Ave #203, San Jose, CA 95129",
+    "lat": 37.292731,
+    "lng": -121.988765,
+    "approx": false
   }
 ];
