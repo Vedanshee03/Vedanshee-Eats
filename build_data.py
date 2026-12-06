@@ -223,6 +223,7 @@ MANUAL = {
     299: (37.323785, -122.009201, False),  # Haidilao Hot Pot - 19409 Stevens Creek Blvd, Cupertino
     300: (37.292731, -121.988765, False),  # Himalayan Magic Masala - Westgate Center, San Jose
     301: (40.767139, -73.989604, False),   # Dream Talk - 453 W 54th St
+    302: (40.747687, -73.986487, False),   # Grace Street - Koreatown (17 W 32nd St)
 }
 
 GOOGLE_QUERIES = {
@@ -253,7 +254,9 @@ GOOGLE_QUERIES = {
     285: "Little Pie Company, 424 W 43rd St, New York, NY 10036",
     286: "Chaat Dog, Time Out Market, 55 Water St, Brooklyn, NY 11201",
     287: "Pangat, 369 5th Ave, Brooklyn, NY 11215",
+    49: "Tous les Jours, 31 W 32nd St, New York, NY 10001",
     301: "Dream Talk, 453 W 54th St, New York, NY 10019",
+    302: "Grace Street, 17 W 32nd St, New York, NY 10001",
 }
 
 with open("geocoded.json") as f:

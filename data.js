@@ -582,8 +582,8 @@ const PLACES = [
     "cuisine": "Korean French Bakery",
     "category": "Bakery",
     "region": "nyc",
-    "location": "New York City",
-    "mapQuery": null,
+    "location": "Koreatown, New York City",
+    "mapQuery": "Tous les Jours, 31 W 32nd St, New York, NY 10001",
     "lat": 40.747905,
     "lng": -73.986999,
     "approx": false
@@ -3599,6 +3599,18 @@ const PLACES = [
     "mapQuery": "Dream Talk, 453 W 54th St, New York, NY 10019",
     "lat": 40.767139,
     "lng": -73.989604,
+    "approx": false
+  },
+  {
+    "id": 301,
+    "name": "Grace Street",
+    "cuisine": "Korean Dessert Cafe",
+    "category": "Cafe",
+    "region": "nyc",
+    "location": "Koreatown, New York City",
+    "mapQuery": "Grace Street, 17 W 32nd St, New York, NY 10001",
+    "lat": 40.747687,
+    "lng": -73.986487,
     "approx": false
   }
 ];
