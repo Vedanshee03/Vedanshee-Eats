@@ -3636,5 +3636,17 @@ const PLACES = [
     "lat": 37.445803,
     "lng": -122.162109,
     "approx": false
+  },
+  {
+    "id": 304,
+    "name": "Plant Blossom",
+    "cuisine": "Vegan / Vegetarian",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Hell's Kitchen, New York City",
+    "mapQuery": "Plant Blossom, 881 10th Ave, New York, NY 10019",
+    "lat": 40.769471,
+    "lng": -73.988536,
+    "approx": false
   }
 ];

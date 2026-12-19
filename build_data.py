@@ -226,6 +226,7 @@ MANUAL = {
     302: (40.747687, -73.986487, False),   # Grace Street - Koreatown (17 W 32nd St)
     303: (37.444285, -122.170791, False),  # Bacio di Latte - Stanford Shopping Center #11A (offset from Anton)
     304: (37.445803, -122.162109, False),  # Local Union 271 - 271 University Ave, Palo Alto
+    305: (40.769471, -73.988536, False),   # Plant Blossom - 881 10th Ave
 }
 
 GOOGLE_QUERIES = {
@@ -259,6 +260,7 @@ GOOGLE_QUERIES = {
     49: "Tous les Jours, 31 W 32nd St, New York, NY 10001",
     301: "Dream Talk, 453 W 54th St, New York, NY 10019",
     302: "Grace Street, 17 W 32nd St, New York, NY 10001",
+    305: "Plant Blossom, 881 10th Ave, New York, NY 10019",
 }
 
 with open("geocoded.json") as f:
