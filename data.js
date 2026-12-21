@@ -3720,5 +3720,29 @@ const PLACES = [
     "lat": 40.738005,
     "lng": -73.989251,
     "approx": false
+  },
+  {
+    "id": 311,
+    "name": "Two Hands Corn Dogs",
+    "cuisine": "Korean Corn Dogs",
+    "category": "Fast Casual",
+    "region": "texas",
+    "location": "Chinatown, Houston, Texas",
+    "mapQuery": "Two Hands Corn Dogs, 9393 Bellaire Blvd Suite F, Houston, TX 77036",
+    "lat": 29.704811,
+    "lng": -95.548034,
+    "approx": false
+  },
+  {
+    "id": 312,
+    "name": "Two Hands Corn Dogs",
+    "cuisine": "Korean Corn Dogs",
+    "category": "Fast Casual",
+    "region": "la",
+    "location": "Little Tokyo, Los Angeles",
+    "mapQuery": "Two Hands Corn Dogs, 118 Japanese Village Plaza Mall, Los Angeles, CA 90012",
+    "lat": 34.049046,
+    "lng": -118.239878,
+    "approx": false
   }
 ];
