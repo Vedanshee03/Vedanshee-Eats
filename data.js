@@ -3744,5 +3744,17 @@ const PLACES = [
     "lat": 34.049046,
     "lng": -118.239878,
     "approx": false
+  },
+  {
+    "id": 313,
+    "name": "Rakkan Ramen",
+    "cuisine": "Japanese / Ramen",
+    "category": "Restaurant",
+    "region": "la",
+    "location": "Little Tokyo, Los Angeles",
+    "mapQuery": "Rakkan Ramen, 359 E 1st St, Los Angeles, CA 90012",
+    "lat": 34.049508,
+    "lng": -118.239428,
+    "approx": false
   }
 ];

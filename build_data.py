@@ -235,6 +235,7 @@ MANUAL = {
     311: (40.738005, -73.989251, False),   # abcV - 38 E 19th St
     312: (29.704811, -95.548034, False),   # Two Hands Corn Dogs - Bellaire Blvd, Houston
     313: (34.049046, -118.239878, False),  # Two Hands Corn Dogs - Japanese Village Plaza, Little Tokyo
+    314: (34.049508, -118.239428, False),  # Rakkan Ramen - 359 E 1st St, Little Tokyo
 }
 
 GOOGLE_QUERIES = {
