@@ -227,6 +227,12 @@ MANUAL = {
     303: (37.444285, -122.170791, False),  # Bacio di Latte - Stanford Shopping Center #11A (offset from Anton)
     304: (37.445803, -122.162109, False),  # Local Union 271 - 271 University Ave, Palo Alto
     305: (40.769471, -73.988536, False),   # Plant Blossom - 881 10th Ave
+    306: (40.736445, -73.989919, True),    # La Méchante - Union Square Holiday Market
+    307: (40.743550, -74.009050, False),   # Bessou - Market 57 at Pier 57 (offset from Ammi/Good to Go)
+    308: (40.736200, -73.990500, True),    # Happy Dumpling - Union Square Holiday Market (as eaten)
+    309: (40.753950, -73.983800, True),    # No Chewing Allowed - Bryant Park Winter Village E43
+    310: (40.753600, -73.984000, True),    # Cocoa Cabin - Bryant Park Winter Village W15
+    311: (40.738005, -73.989251, False),   # abcV - 38 E 19th St
 }
 
 GOOGLE_QUERIES = {
@@ -261,6 +267,12 @@ GOOGLE_QUERIES = {
     301: "Dream Talk, 453 W 54th St, New York, NY 10019",
     302: "Grace Street, 17 W 32nd St, New York, NY 10001",
     305: "Plant Blossom, 881 10th Ave, New York, NY 10019",
+    306: "La Méchante, Union Square Holiday Market, New York, NY 10003",
+    307: "Bessou, Market 57 at Pier 57, 25 11th Ave, New York, NY 10011",
+    308: "Happy Dumpling, Union Square Holiday Market, New York, NY 10003",
+    309: "No Chewing Allowed, Bryant Park Winter Village, New York, NY 10018",
+    310: "Cocoa Cabin, Bryant Park Winter Village, New York, NY 10018",
+    311: "abcV, 38 E 19th St, New York, NY 10003",
 }
 
 with open("geocoded.json") as f:

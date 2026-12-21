@@ -302,5 +302,11 @@
   {"id": 302, "name": "Grace Street", "cuisine": "Korean Dessert Cafe", "category": "Cafe", "region": "nyc", "location": "Koreatown, New York City", "query": "Grace Street, 17 W 32nd St, New York, NY 10001"},
   {"id": 303, "name": "Bacio di Latte", "cuisine": "Italian Gelato", "category": "Dessert", "region": "sf", "location": "Stanford Shopping Center, Palo Alto, California", "query": "Bacio di Latte, 660 Stanford Shopping Center #11A, Palo Alto, CA 94304"},
   {"id": 304, "name": "Local Union 271", "cuisine": "American", "category": "Restaurant", "region": "sf", "location": "Downtown Palo Alto, California", "query": "Local Union 271, 271 University Ave, Palo Alto, CA 94301"},
-  {"id": 305, "name": "Plant Blossom", "cuisine": "Vegan / Vegetarian", "category": "Restaurant", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Plant Blossom, 881 10th Ave, New York, NY 10019"}
+  {"id": 305, "name": "Plant Blossom", "cuisine": "Vegan / Vegetarian", "category": "Restaurant", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Plant Blossom, 881 10th Ave, New York, NY 10019"},
+  {"id": 306, "name": "La Méchante", "cuisine": "French Tartes", "category": "Bakery", "region": "nyc", "location": "Union Square Holiday Market, New York City", "query": "La Méchante, Union Square Holiday Market, New York, NY 10003"},
+  {"id": 307, "name": "Bessou", "cuisine": "Japanese Comfort Food / Sando", "category": "Restaurant", "region": "nyc", "location": "Market 57 at Pier 57, Chelsea, New York City", "query": "Bessou, Market 57 at Pier 57, 25 11th Ave, New York, NY 10011"},
+  {"id": 308, "name": "Happy Dumpling", "cuisine": "Dumplings", "category": "Street Food", "region": "nyc", "location": "Union Square Holiday Market, New York City", "query": "Happy Dumpling, Union Square Holiday Market, New York, NY 10003"},
+  {"id": 309, "name": "No Chewing Allowed", "cuisine": "Chocolate / Hot Chocolate", "category": "Dessert", "region": "nyc", "location": "Bryant Park Winter Village, New York City", "query": "No Chewing Allowed, Bryant Park Winter Village, New York, NY 10018"},
+  {"id": 310, "name": "Cocoa Cabin", "cuisine": "Hot Chocolate", "category": "Dessert", "region": "nyc", "location": "Bryant Park Winter Village, New York City", "query": "Cocoa Cabin, Bryant Park Winter Village, New York, NY 10018"},
+  {"id": 311, "name": "abcV", "cuisine": "Plant-Based / Vegetarian", "category": "Restaurant", "region": "nyc", "location": "Flatiron, New York City", "query": "abcV, 38 E 19th St, New York, NY 10003"}
 ]

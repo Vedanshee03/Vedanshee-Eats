@@ -3648,5 +3648,77 @@ const PLACES = [
     "lat": 40.769471,
     "lng": -73.988536,
     "approx": false
+  },
+  {
+    "id": 305,
+    "name": "La Méchante",
+    "cuisine": "French Tartes",
+    "category": "Bakery",
+    "region": "nyc",
+    "location": "Union Square Holiday Market, New York City",
+    "mapQuery": "La Méchante, Union Square Holiday Market, New York, NY 10003",
+    "lat": 40.736445,
+    "lng": -73.989919,
+    "approx": true
+  },
+  {
+    "id": 306,
+    "name": "Bessou",
+    "cuisine": "Japanese Comfort Food / Sando",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Market 57 at Pier 57, Chelsea, New York City",
+    "mapQuery": "Bessou, Market 57 at Pier 57, 25 11th Ave, New York, NY 10011",
+    "lat": 40.74355,
+    "lng": -74.00905,
+    "approx": false
+  },
+  {
+    "id": 307,
+    "name": "Happy Dumpling",
+    "cuisine": "Dumplings",
+    "category": "Street Food",
+    "region": "nyc",
+    "location": "Union Square Holiday Market, New York City",
+    "mapQuery": "Happy Dumpling, Union Square Holiday Market, New York, NY 10003",
+    "lat": 40.7362,
+    "lng": -73.9905,
+    "approx": true
+  },
+  {
+    "id": 308,
+    "name": "No Chewing Allowed",
+    "cuisine": "Chocolate / Hot Chocolate",
+    "category": "Dessert",
+    "region": "nyc",
+    "location": "Bryant Park Winter Village, New York City",
+    "mapQuery": "No Chewing Allowed, Bryant Park Winter Village, New York, NY 10018",
+    "lat": 40.75395,
+    "lng": -73.9838,
+    "approx": true
+  },
+  {
+    "id": 309,
+    "name": "Cocoa Cabin",
+    "cuisine": "Hot Chocolate",
+    "category": "Dessert",
+    "region": "nyc",
+    "location": "Bryant Park Winter Village, New York City",
+    "mapQuery": "Cocoa Cabin, Bryant Park Winter Village, New York, NY 10018",
+    "lat": 40.7536,
+    "lng": -73.984,
+    "approx": true
+  },
+  {
+    "id": 310,
+    "name": "abcV",
+    "cuisine": "Plant-Based / Vegetarian",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Flatiron, New York City",
+    "mapQuery": "abcV, 38 E 19th St, New York, NY 10003",
+    "lat": 40.738005,
+    "lng": -73.989251,
+    "approx": false
   }
 ];
