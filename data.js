@@ -3792,5 +3792,17 @@ const PLACES = [
     "lat": 40.75395,
     "lng": -73.9832,
     "approx": true
+  },
+  {
+    "id": 317,
+    "name": "Cheese Wheel Pasta",
+    "cuisine": "Italian / Pasta",
+    "category": "Street Food",
+    "region": "nyc",
+    "location": "Bryant Park Winter Village, New York City",
+    "mapQuery": "Cheese Wheel Pasta, Bryant Park Winter Village, New York, NY 10018",
+    "lat": 40.75425,
+    "lng": -73.9837,
+    "approx": true
   }
 ];
