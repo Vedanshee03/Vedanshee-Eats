@@ -238,6 +238,7 @@ MANUAL = {
     314: (34.049508, -118.239428, False),  # Rakkan Ramen - 359 E 1st St, Little Tokyo
     315: (40.754100, -73.983400, True),    # S'mores N'More - Bryant Park Winter Village
     316: (40.728879, -73.984972, False),   # Apollo Bagels - 242 E 10th St
+    317: (40.753950, -73.983200, True),    # Home Frite - Bryant Park Winter Village R5
 }
 
 GOOGLE_QUERIES = {
@@ -280,6 +281,7 @@ GOOGLE_QUERIES = {
     311: "abcV, 38 E 19th St, New York, NY 10003",
     315: "S'mores N'More, Bryant Park Winter Village, New York, NY 10018",
     316: "Apollo Bagels, 242 E 10th St, New York, NY 10003",
+    317: "Home Frite, Bryant Park Winter Village, New York, NY 10018",
 }
 
 with open("geocoded.json") as f:

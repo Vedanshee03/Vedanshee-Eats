@@ -3780,5 +3780,17 @@ const PLACES = [
     "lat": 40.728879,
     "lng": -73.984972,
     "approx": false
+  },
+  {
+    "id": 316,
+    "name": "Home Frite",
+    "cuisine": "Belgian Fries",
+    "category": "Street Food",
+    "region": "nyc",
+    "location": "Bryant Park Winter Village, New York City",
+    "mapQuery": "Home Frite, Bryant Park Winter Village, New York, NY 10018",
+    "lat": 40.75395,
+    "lng": -73.9832,
+    "approx": true
   }
 ];
