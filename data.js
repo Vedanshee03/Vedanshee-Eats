@@ -3756,5 +3756,29 @@ const PLACES = [
     "lat": 34.049508,
     "lng": -118.239428,
     "approx": false
+  },
+  {
+    "id": 314,
+    "name": "S'mores N'More",
+    "cuisine": "S'mores / Hot Chocolate",
+    "category": "Dessert",
+    "region": "nyc",
+    "location": "Bryant Park Winter Village, New York City",
+    "mapQuery": "S'mores N'More, Bryant Park Winter Village, New York, NY 10018",
+    "lat": 40.7541,
+    "lng": -73.9834,
+    "approx": true
+  },
+  {
+    "id": 315,
+    "name": "Apollo Bagels",
+    "cuisine": "Bagels",
+    "category": "Bakery",
+    "region": "nyc",
+    "location": "East Village, New York City",
+    "mapQuery": "Apollo Bagels, 242 E 10th St, New York, NY 10003",
+    "lat": 40.728879,
+    "lng": -73.984972,
+    "approx": false
   }
 ];

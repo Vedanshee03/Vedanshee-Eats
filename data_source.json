@@ -311,5 +311,7 @@
   {"id": 311, "name": "abcV", "cuisine": "Plant-Based / Vegetarian", "category": "Restaurant", "region": "nyc", "location": "Flatiron, New York City", "query": "abcV, 38 E 19th St, New York, NY 10003"},
   {"id": 312, "name": "Two Hands Corn Dogs", "cuisine": "Korean Corn Dogs", "category": "Fast Casual", "region": "texas", "location": "Chinatown, Houston, Texas", "query": "Two Hands Corn Dogs, 9393 Bellaire Blvd Suite F, Houston, TX 77036"},
   {"id": 313, "name": "Two Hands Corn Dogs", "cuisine": "Korean Corn Dogs", "category": "Fast Casual", "region": "la", "location": "Little Tokyo, Los Angeles", "query": "Two Hands Corn Dogs, 118 Japanese Village Plaza Mall, Los Angeles, CA 90012"},
-  {"id": 314, "name": "Rakkan Ramen", "cuisine": "Japanese / Ramen", "category": "Restaurant", "region": "la", "location": "Little Tokyo, Los Angeles", "query": "Rakkan Ramen, 359 E 1st St, Los Angeles, CA 90012"}
+  {"id": 314, "name": "Rakkan Ramen", "cuisine": "Japanese / Ramen", "category": "Restaurant", "region": "la", "location": "Little Tokyo, Los Angeles", "query": "Rakkan Ramen, 359 E 1st St, Los Angeles, CA 90012"},
+  {"id": 315, "name": "S'mores N'More", "cuisine": "S'mores / Hot Chocolate", "category": "Dessert", "region": "nyc", "location": "Bryant Park Winter Village, New York City", "query": "S'mores N'More, Bryant Park Winter Village, New York, NY 10018"},
+  {"id": 316, "name": "Apollo Bagels", "cuisine": "Bagels", "category": "Bakery", "region": "nyc", "location": "East Village, New York City", "query": "Apollo Bagels, 242 E 10th St, New York, NY 10003"}
 ]

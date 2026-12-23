@@ -236,6 +236,8 @@ MANUAL = {
     312: (29.704811, -95.548034, False),   # Two Hands Corn Dogs - Bellaire Blvd, Houston
     313: (34.049046, -118.239878, False),  # Two Hands Corn Dogs - Japanese Village Plaza, Little Tokyo
     314: (34.049508, -118.239428, False),  # Rakkan Ramen - 359 E 1st St, Little Tokyo
+    315: (40.754100, -73.983400, True),    # S'mores N'More - Bryant Park Winter Village
+    316: (40.728879, -73.984972, False),   # Apollo Bagels - 242 E 10th St
 }
 
 GOOGLE_QUERIES = {
@@ -276,6 +278,8 @@ GOOGLE_QUERIES = {
     309: "No Chewing Allowed, Bryant Park Winter Village, New York, NY 10018",
     310: "Cocoa Cabin, Bryant Park Winter Village, New York, NY 10018",
     311: "abcV, 38 E 19th St, New York, NY 10003",
+    315: "S'mores N'More, Bryant Park Winter Village, New York, NY 10018",
+    316: "Apollo Bagels, 242 E 10th St, New York, NY 10003",
 }
 
 with open("geocoded.json") as f:
