@@ -3840,5 +3840,17 @@ const PLACES = [
     "lat": 40.740293,
     "lng": -73.989579,
     "approx": false
+  },
+  {
+    "id": 321,
+    "name": "Shakalaka Bakery",
+    "cuisine": "Chinese Bakery",
+    "category": "Bakery",
+    "region": "nyc",
+    "location": "Flushing Chinatown, Queens",
+    "mapQuery": "Shakalaka Bakery, 136-76 Roosevelt Ave, Flushing, NY 11354",
+    "lat": 40.760141,
+    "lng": -73.827331,
+    "approx": false
   }
 ];

@@ -243,6 +243,7 @@ MANUAL = {
     319: (40.800798, -73.967649, False),   # Mama's TOO! - 2750 Broadway UWS
     320: (40.753400, -73.983300, True),    # Down the Chimney - Bryant Park Winter Village S17
     321: (40.740293, -73.989579, False),   # Harry Potter New York Butterbeer Bar - 935 Broadway
+    322: (40.760141, -73.827331, False),   # Shakalaka Bakery - 136-76 Roosevelt Ave, Flushing
 }
 
 GOOGLE_QUERIES = {
@@ -290,6 +291,7 @@ GOOGLE_QUERIES = {
     319: "Mama's TOO!, 2750 Broadway, New York, NY 10025",
     320: "Down the Chimney, Bryant Park Winter Village, New York, NY 10018",
     321: "Harry Potter New York Butterbeer Bar, 935 Broadway, New York, NY 10010",
+    322: "Shakalaka Bakery, 136-76 Roosevelt Ave, Flushing, NY 11354",
 }
 
 with open("geocoded.json") as f:
