@@ -3804,5 +3804,29 @@ const PLACES = [
     "lat": 40.75425,
     "lng": -73.9837,
     "approx": true
+  },
+  {
+    "id": 318,
+    "name": "Mama's TOO!",
+    "cuisine": "Pizza / Sandwiches",
+    "category": "Pizza",
+    "region": "nyc",
+    "location": "Upper West Side, New York City",
+    "mapQuery": "Mama's TOO!, 2750 Broadway, New York, NY 10025",
+    "lat": 40.800798,
+    "lng": -73.967649,
+    "approx": false
+  },
+  {
+    "id": 319,
+    "name": "Down the Chimney",
+    "cuisine": "Chimney Cakes / Hot Chocolate",
+    "category": "Dessert",
+    "region": "nyc",
+    "location": "Bryant Park Winter Village, New York City",
+    "mapQuery": "Down the Chimney, Bryant Park Winter Village, New York, NY 10018",
+    "lat": 40.7534,
+    "lng": -73.9833,
+    "approx": true
   }
 ];

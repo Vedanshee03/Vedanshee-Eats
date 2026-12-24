@@ -240,6 +240,8 @@ MANUAL = {
     316: (40.728879, -73.984972, False),   # Apollo Bagels - 242 E 10th St
     317: (40.753950, -73.983200, True),    # Home Frite - Bryant Park Winter Village R5
     318: (40.754250, -73.983700, True),    # Cheese Wheel Pasta - Bryant Park Winter Village N54
+    319: (40.800798, -73.967649, False),   # Mama's TOO! - 2750 Broadway UWS
+    320: (40.753400, -73.983300, True),    # Down the Chimney - Bryant Park Winter Village S17
 }
 
 GOOGLE_QUERIES = {
@@ -284,6 +286,8 @@ GOOGLE_QUERIES = {
     316: "Apollo Bagels, 242 E 10th St, New York, NY 10003",
     317: "Home Frite, Bryant Park Winter Village, New York, NY 10018",
     318: "Cheese Wheel Pasta, Bryant Park Winter Village, New York, NY 10018",
+    319: "Mama's TOO!, 2750 Broadway, New York, NY 10025",
+    320: "Down the Chimney, Bryant Park Winter Village, New York, NY 10018",
 }
 
 with open("geocoded.json") as f:
