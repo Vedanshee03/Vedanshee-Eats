@@ -3828,5 +3828,17 @@ const PLACES = [
     "lat": 40.7534,
     "lng": -73.9833,
     "approx": true
+  },
+  {
+    "id": 320,
+    "name": "Harry Potter New York Butterbeer Bar",
+    "cuisine": "Butterbeer / Desserts",
+    "category": "Dessert",
+    "region": "nyc",
+    "location": "Flatiron, New York City",
+    "mapQuery": "Harry Potter New York Butterbeer Bar, 935 Broadway, New York, NY 10010",
+    "lat": 40.740293,
+    "lng": -73.989579,
+    "approx": false
   }
 ];

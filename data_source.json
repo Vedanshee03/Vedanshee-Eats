@@ -317,5 +317,6 @@
   {"id": 317, "name": "Home Frite", "cuisine": "Belgian Fries", "category": "Street Food", "region": "nyc", "location": "Bryant Park Winter Village, New York City", "query": "Home Frite, Bryant Park Winter Village, New York, NY 10018"},
   {"id": 318, "name": "Cheese Wheel Pasta", "cuisine": "Italian / Pasta", "category": "Street Food", "region": "nyc", "location": "Bryant Park Winter Village, New York City", "query": "Cheese Wheel Pasta, Bryant Park Winter Village, New York, NY 10018"},
   {"id": 319, "name": "Mama's TOO!", "cuisine": "Pizza / Sandwiches", "category": "Pizza", "region": "nyc", "location": "Upper West Side, New York City", "query": "Mama's TOO!, 2750 Broadway, New York, NY 10025"},
-  {"id": 320, "name": "Down the Chimney", "cuisine": "Chimney Cakes / Hot Chocolate", "category": "Dessert", "region": "nyc", "location": "Bryant Park Winter Village, New York City", "query": "Down the Chimney, Bryant Park Winter Village, New York, NY 10018"}
+  {"id": 320, "name": "Down the Chimney", "cuisine": "Chimney Cakes / Hot Chocolate", "category": "Dessert", "region": "nyc", "location": "Bryant Park Winter Village, New York City", "query": "Down the Chimney, Bryant Park Winter Village, New York, NY 10018"},
+  {"id": 321, "name": "Harry Potter New York Butterbeer Bar", "cuisine": "Butterbeer / Desserts", "category": "Dessert", "region": "nyc", "location": "Flatiron, New York City", "query": "Harry Potter New York Butterbeer Bar, 935 Broadway, New York, NY 10010"}
 ]
