@@ -319,5 +319,12 @@
   {"id": 319, "name": "Mama's TOO!", "cuisine": "Pizza / Sandwiches", "category": "Pizza", "region": "nyc", "location": "Upper West Side, New York City", "query": "Mama's TOO!, 2750 Broadway, New York, NY 10025"},
   {"id": 320, "name": "Down the Chimney", "cuisine": "Chimney Cakes / Hot Chocolate", "category": "Dessert", "region": "nyc", "location": "Bryant Park Winter Village, New York City", "query": "Down the Chimney, Bryant Park Winter Village, New York, NY 10018"},
   {"id": 321, "name": "Harry Potter New York Butterbeer Bar", "cuisine": "Butterbeer / Desserts", "category": "Dessert", "region": "nyc", "location": "Flatiron, New York City", "query": "Harry Potter New York Butterbeer Bar, 935 Broadway, New York, NY 10010"},
-  {"id": 322, "name": "Shakalaka Bakery", "cuisine": "Chinese Bakery", "category": "Bakery", "region": "nyc", "location": "Flushing Chinatown, Queens", "query": "Shakalaka Bakery, 136-76 Roosevelt Ave, Flushing, NY 11354"}
+  {"id": 322, "name": "Shakalaka Bakery", "cuisine": "Chinese Bakery", "category": "Bakery", "region": "nyc", "location": "Flushing Chinatown, Queens", "query": "Shakalaka Bakery, 136-76 Roosevelt Ave, Flushing, NY 11354"},
+  {"id": 323, "name": "Nizza", "cuisine": "Italian / Pizza", "category": "Restaurant", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Nizza, 630 9th Ave, New York, NY 10036"},
+  {"id": 324, "name": "Rosetta Bakery", "cuisine": "Bakery / Cafe", "category": "Bakery", "region": "nyc", "location": "Bryant Park, New York City", "query": "Rosetta Bakery, 120 W 42nd St, New York, NY 10036"},
+  {"id": 325, "name": "Isla & Co", "cuisine": "Australian Cafe", "category": "Cafe", "region": "nyc", "location": "Midtown, New York City", "query": "Isla & Co, 25 W 38th St, New York, NY 10018"},
+  {"id": 326, "name": "Briciola", "cuisine": "Italian / Wine Bar", "category": "Restaurant", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Briciola, 370 W 51st St, New York, NY 10019"},
+  {"id": 327, "name": "Minuto Bauli", "cuisine": "Italian Pastry / Cafe", "category": "Bakery", "region": "nyc", "location": "Union Square, New York City", "query": "Minuto Bauli, 866 Broadway, New York, NY 10003"},
+  {"id": 328, "name": "Maison Patisserie", "cuisine": "French Bakery", "category": "Bakery", "region": "nyc", "location": "Times Square, New York City", "query": "Maison Patisserie, 750 8th Ave, New York, NY 10036"},
+  {"id": 329, "name": "Laza Dessert Cafe", "cuisine": "Middle Eastern Desserts", "category": "Dessert", "region": "nyc", "location": "Astoria, Queens", "query": "Laza Dessert Cafe, 25-33 Steinway St, Astoria, NY 11103"}
 ]

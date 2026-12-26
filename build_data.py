@@ -244,6 +244,13 @@ MANUAL = {
     320: (40.753400, -73.983300, True),    # Down the Chimney - Bryant Park Winter Village S17
     321: (40.740293, -73.989579, False),   # Harry Potter New York Butterbeer Bar - 935 Broadway
     322: (40.760141, -73.827331, False),   # Shakalaka Bakery - 136-76 Roosevelt Ave, Flushing
+    323: (40.760047, -73.991196, False),   # Nizza - 630 9th Ave
+    324: (40.754734, -73.985402, False),   # Rosetta Bakery - 120 W 42nd St, Bryant Park
+    325: (40.751780, -73.984081, False),   # Isla & Co - 25 W 38th St
+    326: (40.763942, -73.988335, False),   # Briciola - 370 W 51st St
+    327: (40.737396, -73.990073, False),   # Minuto Bauli - 866 Broadway
+    328: (40.759808, -73.987613, False),   # Maison Patisserie - 750 8th Ave
+    329: (40.767014, -73.912153, False),   # Laza Dessert Cafe - 25-33 Steinway St, Astoria
 }
 
 GOOGLE_QUERIES = {
@@ -292,6 +299,13 @@ GOOGLE_QUERIES = {
     320: "Down the Chimney, Bryant Park Winter Village, New York, NY 10018",
     321: "Harry Potter New York Butterbeer Bar, 935 Broadway, New York, NY 10010",
     322: "Shakalaka Bakery, 136-76 Roosevelt Ave, Flushing, NY 11354",
+    323: "Nizza, 630 9th Ave, New York, NY 10036",
+    324: "Rosetta Bakery, 120 W 42nd St, New York, NY 10036",
+    325: "Isla & Co, 25 W 38th St, New York, NY 10018",
+    326: "Briciola, 370 W 51st St, New York, NY 10019",
+    327: "Minuto Bauli, 866 Broadway, New York, NY 10003",
+    328: "Maison Patisserie, 750 8th Ave, New York, NY 10036",
+    329: "Laza Dessert Cafe, 25-33 Steinway St, Astoria, NY 11103",
 }
 
 with open("geocoded.json") as f:

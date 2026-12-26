@@ -3852,5 +3852,89 @@ const PLACES = [
     "lat": 40.760141,
     "lng": -73.827331,
     "approx": false
+  },
+  {
+    "id": 322,
+    "name": "Nizza",
+    "cuisine": "Italian / Pizza",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Hell's Kitchen, New York City",
+    "mapQuery": "Nizza, 630 9th Ave, New York, NY 10036",
+    "lat": 40.760047,
+    "lng": -73.991196,
+    "approx": false
+  },
+  {
+    "id": 323,
+    "name": "Rosetta Bakery",
+    "cuisine": "Bakery / Cafe",
+    "category": "Bakery",
+    "region": "nyc",
+    "location": "Bryant Park, New York City",
+    "mapQuery": "Rosetta Bakery, 120 W 42nd St, New York, NY 10036",
+    "lat": 40.754734,
+    "lng": -73.985402,
+    "approx": false
+  },
+  {
+    "id": 324,
+    "name": "Isla & Co",
+    "cuisine": "Australian Cafe",
+    "category": "Cafe",
+    "region": "nyc",
+    "location": "Midtown, New York City",
+    "mapQuery": "Isla & Co, 25 W 38th St, New York, NY 10018",
+    "lat": 40.75178,
+    "lng": -73.984081,
+    "approx": false
+  },
+  {
+    "id": 325,
+    "name": "Briciola",
+    "cuisine": "Italian / Wine Bar",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Hell's Kitchen, New York City",
+    "mapQuery": "Briciola, 370 W 51st St, New York, NY 10019",
+    "lat": 40.763942,
+    "lng": -73.988335,
+    "approx": false
+  },
+  {
+    "id": 326,
+    "name": "Minuto Bauli",
+    "cuisine": "Italian Pastry / Cafe",
+    "category": "Bakery",
+    "region": "nyc",
+    "location": "Union Square, New York City",
+    "mapQuery": "Minuto Bauli, 866 Broadway, New York, NY 10003",
+    "lat": 40.737396,
+    "lng": -73.990073,
+    "approx": false
+  },
+  {
+    "id": 327,
+    "name": "Maison Patisserie",
+    "cuisine": "French Bakery",
+    "category": "Bakery",
+    "region": "nyc",
+    "location": "Times Square, New York City",
+    "mapQuery": "Maison Patisserie, 750 8th Ave, New York, NY 10036",
+    "lat": 40.759808,
+    "lng": -73.987613,
+    "approx": false
+  },
+  {
+    "id": 328,
+    "name": "Laza Dessert Cafe",
+    "cuisine": "Middle Eastern Desserts",
+    "category": "Dessert",
+    "region": "nyc",
+    "location": "Astoria, Queens",
+    "mapQuery": "Laza Dessert Cafe, 25-33 Steinway St, Astoria, NY 11103",
+    "lat": 40.767014,
+    "lng": -73.912153,
+    "approx": false
   }
 ];
