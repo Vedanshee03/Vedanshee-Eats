@@ -326,5 +326,6 @@
   {"id": 326, "name": "Briciola", "cuisine": "Italian / Wine Bar", "category": "Restaurant", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Briciola, 370 W 51st St, New York, NY 10019"},
   {"id": 327, "name": "Minuto Bauli", "cuisine": "Italian Pastry / Cafe", "category": "Bakery", "region": "nyc", "location": "Union Square, New York City", "query": "Minuto Bauli, 866 Broadway, New York, NY 10003"},
   {"id": 328, "name": "Maison Patisserie", "cuisine": "French Bakery", "category": "Bakery", "region": "nyc", "location": "Times Square, New York City", "query": "Maison Patisserie, 750 8th Ave, New York, NY 10036"},
-  {"id": 329, "name": "Laza Dessert Cafe", "cuisine": "Middle Eastern Desserts", "category": "Dessert", "region": "nyc", "location": "Astoria, Queens", "query": "Laza Dessert Cafe, 25-33 Steinway St, Astoria, NY 11103"}
+  {"id": 329, "name": "Laza Dessert Cafe", "cuisine": "Middle Eastern Desserts", "category": "Dessert", "region": "nyc", "location": "Astoria, Queens", "query": "Laza Dessert Cafe, 25-33 Steinway St, Astoria, NY 11103"},
+  {"id": 330, "name": "Brooklyn Farmacy & Soda Fountain", "cuisine": "Soda Fountain / Ice Cream", "category": "Dessert", "region": "nyc", "location": "Carroll Gardens, Brooklyn", "query": "Brooklyn Farmacy & Soda Fountain, 513 Henry St, Brooklyn, NY 11231"}
 ]

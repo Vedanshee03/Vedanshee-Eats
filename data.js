@@ -3936,5 +3936,17 @@ const PLACES = [
     "lat": 40.767014,
     "lng": -73.912153,
     "approx": false
+  },
+  {
+    "id": 329,
+    "name": "Brooklyn Farmacy & Soda Fountain",
+    "cuisine": "Soda Fountain / Ice Cream",
+    "category": "Dessert",
+    "region": "nyc",
+    "location": "Carroll Gardens, Brooklyn",
+    "mapQuery": "Brooklyn Farmacy & Soda Fountain, 513 Henry St, Brooklyn, NY 11231",
+    "lat": 40.684002,
+    "lng": -73.99931,
+    "approx": false
   }
 ];

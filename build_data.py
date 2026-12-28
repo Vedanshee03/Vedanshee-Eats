@@ -251,6 +251,7 @@ MANUAL = {
     327: (40.737396, -73.990073, False),   # Minuto Bauli - 866 Broadway
     328: (40.759808, -73.987613, False),   # Maison Patisserie - 750 8th Ave
     329: (40.767014, -73.912153, False),   # Laza Dessert Cafe - 25-33 Steinway St, Astoria
+    330: (40.684002, -73.999310, False),   # Brooklyn Farmacy & Soda Fountain - 513 Henry St
 }
 
 GOOGLE_QUERIES = {
@@ -306,6 +307,7 @@ GOOGLE_QUERIES = {
     327: "Minuto Bauli, 866 Broadway, New York, NY 10003",
     328: "Maison Patisserie, 750 8th Ave, New York, NY 10036",
     329: "Laza Dessert Cafe, 25-33 Steinway St, Astoria, NY 11103",
+    330: "Brooklyn Farmacy & Soda Fountain, 513 Henry St, Brooklyn, NY 11231",
 }
 
 with open("geocoded.json") as f:
