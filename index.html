@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#9749;</text></svg>" />
 </head>
 <body>
@@ -52,9 +52,14 @@
 
     <section class="map-wrap">
       <div id="map"></div>
-      <button type="button" class="shows-toggle" id="shows-toggle" aria-expanded="false" aria-controls="shows-panel">
-        &#127917; Shows I&rsquo;ve Seen <span class="shows-count" id="shows-count"></span>
-      </button>
+      <div class="map-overlays">
+        <button type="button" class="shows-toggle" id="shows-toggle" aria-expanded="false" aria-controls="shows-panel">
+          &#127917; Shows I&rsquo;ve Seen <span class="shows-count" id="shows-count"></span>
+        </button>
+        <button type="button" class="museums-toggle" id="museums-toggle" aria-expanded="false" aria-controls="museums-panel">
+          &#127963; Museums I&rsquo;ve Visited <span class="museums-count" id="museums-count"></span>
+        </button>
+      </div>
       <div class="shows-panel" id="shows-panel" hidden>
         <div class="shows-panel-head">
           <div>
@@ -64,6 +69,16 @@
           <button type="button" class="shows-close" id="shows-close" aria-label="Close shows list">&times;</button>
         </div>
         <ul class="shows-list" id="shows-list"></ul>
+      </div>
+      <div class="museums-panel" id="museums-panel" hidden>
+        <div class="museums-panel-head">
+          <div>
+            <h2>&#127963; Museums I&rsquo;ve Visited</h2>
+            <p id="museums-panel-sub">Galleries and exhibits in DC and NYC</p>
+          </div>
+          <button type="button" class="museums-close" id="museums-close" aria-label="Close museums list">&times;</button>
+        </div>
+        <ul class="museums-list" id="museums-list"></ul>
       </div>
       <div class="map-badge">&#9749; A little bit of Stars Hollow, wherever you go</div>
     </section>
@@ -77,6 +92,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="data.js?v=57"></script>
   <script src="shows.js?v=1"></script>
-  <script src="app.js?v=35"></script>
+  <script src="museums.js?v=1"></script>
+  <script src="app.js?v=36"></script>
 </body>
 </html>

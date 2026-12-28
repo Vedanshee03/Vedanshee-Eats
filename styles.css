@@ -398,7 +398,8 @@ body {
 }
 
 .popup-back-list,
-.popup-back-shows {
+.popup-back-shows,
+.popup-back-museums {
   display: none;
   width: 100%;
   margin-top: 10px;
@@ -418,22 +419,33 @@ body {
   border-color: var(--velvet-gold);
 }
 
-.shows-toggle {
+.map-overlays {
   position: absolute;
   top: 12px;
   right: 12px;
   z-index: 900;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.shows-toggle,
+.museums-toggle {
   padding: 8px 14px;
-  border: 2px solid var(--velvet-gold);
   border-radius: 999px;
-  background: var(--velvet);
-  color: #fff3dc;
   font-family: "Playfair Display", serif;
   font-size: 13.5px;
   font-weight: 700;
   cursor: pointer;
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
   animation: curtain-call 0.7s ease 1.2s both;
+}
+
+.shows-toggle {
+  border: 2px solid var(--velvet-gold);
+  background: var(--velvet);
+  color: #fff3dc;
 }
 
 .shows-toggle:hover,
@@ -455,23 +467,28 @@ body {
   100% { transform: scale(1); }
 }
 
-.shows-panel {
+.shows-panel,
+.museums-panel {
   position: absolute;
-  top: 56px;
+  top: 100px;
   right: 12px;
   z-index: 900;
   display: flex;
   flex-direction: column;
   width: 285px;
-  max-height: calc(100% - 110px);
+  max-height: calc(100% - 154px);
   overflow: hidden;
   background: var(--card);
-  border: 1.5px solid var(--velvet);
   border-radius: 12px;
   box-shadow: 0 8px 24px var(--shadow);
 }
 
-.shows-panel[hidden] { display: none; }
+.shows-panel {
+  border: 1.5px solid var(--velvet);
+}
+
+.shows-panel[hidden],
+.museums-panel[hidden] { display: none; }
 
 .shows-panel-head {
   display: flex;
@@ -553,6 +570,116 @@ body {
 
 .popup-shows li + li { margin-top: 2px; }
 
+/* — Museums — */
+.museum-marker {
+  background: var(--pine);
+  border-color: var(--gold);
+}
+
+.museums-toggle {
+  border: 2px solid var(--gold);
+  background: var(--pine);
+  color: #fff8ee;
+}
+
+.museums-toggle:hover,
+.museums-toggle.active { background: #3d4a30; }
+
+.museums-toggle[hidden] { display: none; }
+
+.museums-count {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #3d4a30;
+  font-size: 11.5px;
+}
+
+.museums-panel {
+  border: 1.5px solid var(--pine);
+}
+
+.museums-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px 8px;
+  background: var(--pine);
+  border-bottom: 2px solid var(--gold);
+  color: #fff8ee;
+}
+
+.museums-panel-head h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+}
+
+.museums-panel-head p {
+  font-size: 10.5px;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+.museums-close {
+  border: none;
+  background: none;
+  color: #fff8ee;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.museums-list {
+  list-style: none;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.museum-card button {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  margin-bottom: 6px;
+  padding: 8px 10px;
+  text-align: left;
+  background: var(--paper);
+  border: 1px solid rgba(79, 93, 63, 0.28);
+  border-left: 4px solid var(--pine);
+  border-radius: 8px;
+  color: var(--ink);
+  font-family: "Lora", serif;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+.museum-card button:hover { transform: translateX(3px); }
+
+.museum-card.active button { background: #eef3e6; }
+
+.museum-title {
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.museum-venue {
+  font-size: 11px;
+  color: var(--plaid-blue);
+}
+
+.popup-museum .popup-cat { color: var(--pine); }
+
+.popup-museum .popup-address {
+  margin-top: 3px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.map-wrap.no-museums .shows-panel { top: 56px; }
+
 /* — Footer — */
 .site-footer {
   text-align: center;
@@ -597,25 +724,34 @@ body {
   }
 
   .popup-back-list,
-  .popup-back-shows { display: block; }
+  .popup-back-shows,
+  .popup-back-museums { display: block; }
 
-  .shows-toggle {
+  .map-overlays {
     top: 10px;
     right: 10px;
+  }
+
+  .shows-toggle,
+  .museums-toggle {
     font-size: 12.5px;
     transition: opacity 0.2s ease;
   }
 
-  .map-wrap.popup-open .shows-toggle {
+  .map-wrap.popup-open .shows-toggle,
+  .map-wrap.popup-open .museums-toggle {
     opacity: 0;
     pointer-events: none;
   }
 
-  .shows-panel {
-    top: 52px;
+  .shows-panel,
+  .museums-panel {
+    top: 96px;
     left: 10px;
     right: 10px;
     width: auto;
-    max-height: calc(100% - 64px);
+    max-height: calc(100% - 108px);
   }
+
+  .map-wrap.no-museums .shows-panel { top: 52px; }
 }

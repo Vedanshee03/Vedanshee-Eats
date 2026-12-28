@@ -284,6 +284,136 @@ map.getContainer().addEventListener("click", (e) => {
   setShowsPanel(true);
 });
 
+/* — Museums — */
+const museumMarkers = new Map();
+const REGION_CITY = { dc: "Washington, DC", nyc: "New York City" };
+
+const museumIcon = L.divIcon({
+  className: "",
+  html: `<div class="gg-marker museum-marker"><span>🏛️</span></div>`,
+  iconSize: [30, 30],
+  iconAnchor: [15, 28],
+  popupAnchor: [0, -26],
+});
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function museumPopupHtml(museum) {
+  const gmaps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${museum.name}, ${museum.address}`)}`;
+  return `<div class="popup-inner popup-museum">
+    <div class="popup-cat">🏛️ Museum</div>
+    <h3>${escapeHtml(museum.name)}</h3>
+    <div class="popup-address">${escapeHtml(museum.address)}</div>
+    <div class="popup-location">${escapeHtml(museum.neighborhood)}, ${REGION_CITY[museum.region]}</div>
+    <a class="popup-link" href="${gmaps}" target="_blank" rel="noopener">Open in Google Maps →</a>
+    <button type="button" class="popup-back-museums">↑ Back to museums</button>
+  </div>`;
+}
+
+MUSEUMS.forEach((museum) => {
+  const marker = L.marker([museum.lat, museum.lng], { icon: museumIcon, zIndexOffset: 500 })
+    .bindPopup(museumPopupHtml(museum));
+  marker.on("click", () => {
+    pendingReturnId = null;
+  });
+  museumMarkers.set(museum.id, marker);
+});
+
+const museumsToggle = document.getElementById("museums-toggle");
+const museumsPanel = document.getElementById("museums-panel");
+const museumsList = document.getElementById("museums-list");
+const museumsCount = document.getElementById("museums-count");
+const museumsPanelSub = document.getElementById("museums-panel-sub");
+
+function museumsForRegion(region = state.region) {
+  if (region === "All") return MUSEUMS;
+  return MUSEUMS.filter((museum) => museum.region === region);
+}
+
+function setMuseumsPanel(open) {
+  museumsPanel.hidden = !open;
+  museumsToggle.classList.toggle("active", open);
+  museumsToggle.setAttribute("aria-expanded", String(open));
+}
+
+museumsToggle.addEventListener("click", () => {
+  const opening = museumsPanel.hidden;
+  if (opening) setShowsPanel(false);
+  setMuseumsPanel(opening);
+});
+document.getElementById("museums-close").addEventListener("click", () => setMuseumsPanel(false));
+
+showsToggle.addEventListener("click", () => {
+  if (!showsPanel.hidden) setMuseumsPanel(false);
+});
+
+function focusMuseum(id) {
+  const marker = museumMarkers.get(id);
+  if (!marker) return;
+  pendingReturnId = null;
+  if (isCompactLayout()) setMuseumsPanel(false);
+  map.invalidateSize();
+  map.flyTo(flyTarget(marker.getLatLng(), 16), 16, { duration: 0.8 });
+  marker.openPopup();
+}
+
+function renderMuseumsList() {
+  const visible = museumsForRegion();
+  museumsCount.textContent = visible.length;
+  museumsPanelSub.textContent =
+    state.region === "dc" ? "A day among the monuments in DC"
+    : state.region === "nyc" ? "Galleries, ice cream, and city stories"
+    : "Galleries and exhibits in DC and NYC";
+  museumsList.innerHTML = "";
+  visible.forEach((museum) => {
+    const li = document.createElement("li");
+    li.className = "museum-card";
+    li.innerHTML = `<button type="button">
+      <span class="museum-title">🏛️ ${escapeHtml(museum.name)}</span>
+      <span class="museum-venue">${escapeHtml(museum.neighborhood)} · ${REGION_CITY[museum.region]}</span>
+    </button>`;
+    li.querySelector("button").addEventListener("click", () => {
+      museumsList.querySelectorAll(".museum-card").forEach((c) => c.classList.remove("active"));
+      li.classList.add("active");
+      focusMuseum(museum.id);
+    });
+    museumsList.appendChild(li);
+  });
+}
+
+function syncMuseumLayer() {
+  const visible = museumsForRegion();
+  const visibleIds = new Set(visible.map((museum) => museum.id));
+  const showMuseums = visible.length > 0;
+  museumsToggle.hidden = !showMuseums;
+  mapWrapEl.classList.toggle("no-museums", !showMuseums);
+  if (!showMuseums) setMuseumsPanel(false);
+
+  museumMarkers.forEach((marker, id) => {
+    const shouldShow = visibleIds.has(id);
+    const onMap = map.hasLayer(marker);
+    if (shouldShow && !onMap) marker.addTo(map);
+    if (!shouldShow && onMap) {
+      if (marker.isPopupOpen()) map.closePopup();
+      map.removeLayer(marker);
+    }
+  });
+  renderMuseumsList();
+}
+
+map.getContainer().addEventListener("click", (e) => {
+  if (!e.target.closest(".popup-back-museums")) return;
+  e.preventDefault();
+  map.closePopup();
+  setMuseumsPanel(true);
+});
+
 /* — Filters — */
 const regions = [
   { id: "All", label: "Everywhere", emoji: "🗺️" },
@@ -315,6 +445,7 @@ regions.forEach((region) => {
     filtersEl.querySelector(".filter-chip")?.classList.add("active");
     render();
     fitVisiblePlaces();
+    syncMuseumLayer();
   });
   locationFiltersEl.appendChild(btn);
 });
@@ -430,3 +561,4 @@ setInterval(() => {
 
 render();
 fitVisiblePlaces();
+syncMuseumLayer();
