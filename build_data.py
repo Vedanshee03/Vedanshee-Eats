@@ -252,6 +252,11 @@ MANUAL = {
     328: (40.759808, -73.987613, False),   # Maison Patisserie - 750 8th Ave
     329: (40.767014, -73.912153, False),   # Laza Dessert Cafe - 25-33 Steinway St, Astoria
     330: (40.684002, -73.999310, False),   # Brooklyn Farmacy & Soda Fountain - 513 Henry St
+    331: (40.685156, -73.994717, False),   # Buddy's Burrito & Taco Bar - 260 Court St
+    332: (40.749957, -73.937488, False),   # Hudson Food Market - Queens Plaza North
+    333: (40.742351, -73.980346, False),   # Vatan - 409 3rd Ave
+    334: (40.682089, -73.993799, False),   # The Scion Project - 288 Smith St
+    335: (40.629992, -74.022723, False),   # Gino's Restaurant - 7414 5th Ave, Bay Ridge
 }
 
 GOOGLE_QUERIES = {
@@ -308,6 +313,11 @@ GOOGLE_QUERIES = {
     328: "Maison Patisserie, 750 8th Ave, New York, NY 10036",
     329: "Laza Dessert Cafe, 25-33 Steinway St, Astoria, NY 11103",
     330: "Brooklyn Farmacy & Soda Fountain, 513 Henry St, Brooklyn, NY 11231",
+    331: "Buddy's Burrito & Taco Bar, 260 Court St, Brooklyn, NY 11231",
+    332: "Hudson Food Market, 29-09 Queens Plaza North, Long Island City, NY 11101",
+    333: "Vatan, 409 3rd Ave, New York, NY 10016",
+    334: "The Scion Project, 288 Smith St, Brooklyn, NY 11231",
+    335: "Gino's Restaurant, 7414 5th Ave, Brooklyn, NY 11209",
 }
 
 with open("geocoded.json") as f:

@@ -3948,5 +3948,65 @@ const PLACES = [
     "lat": 40.684002,
     "lng": -73.99931,
     "approx": false
+  },
+  {
+    "id": 330,
+    "name": "Buddy's Burrito & Taco Bar",
+    "cuisine": "Mexican",
+    "category": "Fast Casual",
+    "region": "nyc",
+    "location": "Cobble Hill, Brooklyn",
+    "mapQuery": "Buddy's Burrito & Taco Bar, 260 Court St, Brooklyn, NY 11231",
+    "lat": 40.685156,
+    "lng": -73.994717,
+    "approx": false
+  },
+  {
+    "id": 331,
+    "name": "Hudson Food Market",
+    "cuisine": "Bagels / Deli",
+    "category": "Bakery",
+    "region": "nyc",
+    "location": "Long Island City, Queens",
+    "mapQuery": "Hudson Food Market, 29-09 Queens Plaza North, Long Island City, NY 11101",
+    "lat": 40.749957,
+    "lng": -73.937488,
+    "approx": false
+  },
+  {
+    "id": 332,
+    "name": "Vatan",
+    "cuisine": "Indian Vegetarian",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Kips Bay, New York City",
+    "mapQuery": "Vatan, 409 3rd Ave, New York, NY 10016",
+    "lat": 40.742351,
+    "lng": -73.980346,
+    "approx": false
+  },
+  {
+    "id": 333,
+    "name": "The Scion Project",
+    "cuisine": "Coffee",
+    "category": "Coffee",
+    "region": "nyc",
+    "location": "Carroll Gardens, Brooklyn",
+    "mapQuery": "The Scion Project, 288 Smith St, Brooklyn, NY 11231",
+    "lat": 40.682089,
+    "lng": -73.993799,
+    "approx": false
+  },
+  {
+    "id": 334,
+    "name": "Gino's Restaurant",
+    "cuisine": "Italian / Pizza",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Bay Ridge, Brooklyn",
+    "mapQuery": "Gino's Restaurant, 7414 5th Ave, Brooklyn, NY 11209",
+    "lat": 40.629992,
+    "lng": -74.022723,
+    "approx": false
   }
 ];

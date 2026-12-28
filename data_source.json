@@ -327,5 +327,10 @@
   {"id": 327, "name": "Minuto Bauli", "cuisine": "Italian Pastry / Cafe", "category": "Bakery", "region": "nyc", "location": "Union Square, New York City", "query": "Minuto Bauli, 866 Broadway, New York, NY 10003"},
   {"id": 328, "name": "Maison Patisserie", "cuisine": "French Bakery", "category": "Bakery", "region": "nyc", "location": "Times Square, New York City", "query": "Maison Patisserie, 750 8th Ave, New York, NY 10036"},
   {"id": 329, "name": "Laza Dessert Cafe", "cuisine": "Middle Eastern Desserts", "category": "Dessert", "region": "nyc", "location": "Astoria, Queens", "query": "Laza Dessert Cafe, 25-33 Steinway St, Astoria, NY 11103"},
-  {"id": 330, "name": "Brooklyn Farmacy & Soda Fountain", "cuisine": "Soda Fountain / Ice Cream", "category": "Dessert", "region": "nyc", "location": "Carroll Gardens, Brooklyn", "query": "Brooklyn Farmacy & Soda Fountain, 513 Henry St, Brooklyn, NY 11231"}
+  {"id": 330, "name": "Brooklyn Farmacy & Soda Fountain", "cuisine": "Soda Fountain / Ice Cream", "category": "Dessert", "region": "nyc", "location": "Carroll Gardens, Brooklyn", "query": "Brooklyn Farmacy & Soda Fountain, 513 Henry St, Brooklyn, NY 11231"},
+  {"id": 331, "name": "Buddy's Burrito & Taco Bar", "cuisine": "Mexican", "category": "Fast Casual", "region": "nyc", "location": "Cobble Hill, Brooklyn", "query": "Buddy's Burrito & Taco Bar, 260 Court St, Brooklyn, NY 11231"},
+  {"id": 332, "name": "Hudson Food Market", "cuisine": "Bagels / Deli", "category": "Bakery", "region": "nyc", "location": "Long Island City, Queens", "query": "Hudson Food Market, 29-09 Queens Plaza North, Long Island City, NY 11101"},
+  {"id": 333, "name": "Vatan", "cuisine": "Indian Vegetarian", "category": "Restaurant", "region": "nyc", "location": "Kips Bay, New York City", "query": "Vatan, 409 3rd Ave, New York, NY 10016"},
+  {"id": 334, "name": "The Scion Project", "cuisine": "Coffee", "category": "Coffee", "region": "nyc", "location": "Carroll Gardens, Brooklyn", "query": "The Scion Project, 288 Smith St, Brooklyn, NY 11231"},
+  {"id": 335, "name": "Gino's Restaurant", "cuisine": "Italian / Pizza", "category": "Restaurant", "region": "nyc", "location": "Bay Ridge, Brooklyn", "query": "Gino's Restaurant, 7414 5th Ave, Brooklyn, NY 11209"}
 ]
