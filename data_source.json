@@ -332,5 +332,10 @@
   {"id": 332, "name": "Hudson Food Market", "cuisine": "Bagels / Deli", "category": "Bakery", "region": "nyc", "location": "Long Island City, Queens", "query": "Hudson Food Market, 29-09 Queens Plaza North, Long Island City, NY 11101"},
   {"id": 333, "name": "Vatan", "cuisine": "Indian Vegetarian", "category": "Restaurant", "region": "nyc", "location": "Kips Bay, New York City", "query": "Vatan, 409 3rd Ave, New York, NY 10016"},
   {"id": 334, "name": "The Scion Project", "cuisine": "Coffee", "category": "Coffee", "region": "nyc", "location": "Carroll Gardens, Brooklyn", "query": "The Scion Project, 288 Smith St, Brooklyn, NY 11231"},
-  {"id": 335, "name": "Gino's Restaurant", "cuisine": "Italian / Pizza", "category": "Restaurant", "region": "nyc", "location": "Bay Ridge, Brooklyn", "query": "Gino's Restaurant, 7414 5th Ave, Brooklyn, NY 11209"}
+  {"id": 335, "name": "Gino's Restaurant", "cuisine": "Italian / Pizza", "category": "Restaurant", "region": "nyc", "location": "Bay Ridge, Brooklyn", "query": "Gino's Restaurant, 7414 5th Ave, Brooklyn, NY 11209"},
+  {"id": 336, "name": "Abitino's Pizza Rock Center", "cuisine": "New York–Style Pizza", "category": "Pizza", "region": "nyc", "location": "Rockefeller Center, New York City", "query": "Abitino's Pizza Rock Center, 5 W 51st St, New York, NY 10020"},
+  {"id": 337, "name": "Aria Hell's Kitchen", "cuisine": "Italian / Wine Bar", "category": "Restaurant", "region": "nyc", "location": "Hell's Kitchen, New York City", "query": "Aria Hell's Kitchen, 369 W 51st St, New York, NY 10019"},
+  {"id": 338, "name": "BK JANI", "cuisine": "Pakistani-Inspired Halal Burgers", "category": "Fast Casual", "region": "nyc", "location": "DeKalb Market Hall, Downtown Brooklyn", "query": "BK JANI, DeKalb Market Hall, 445 Albee Square West, Brooklyn, NY 11201"},
+  {"id": 339, "name": "Moritz", "cuisine": "German & Austrian Street Food / Fries", "category": "Street Food", "region": "nyc", "location": "DeKalb Market Hall, Downtown Brooklyn", "query": "Moritz, DeKalb Market Hall, 445 Albee Square West, Brooklyn, NY 11201"},
+  {"id": 340, "name": "Eataly Caffè Rockefeller Center", "cuisine": "Italian Coffee & Pastries", "category": "Cafe", "region": "nyc", "location": "Rockefeller Center, New York City", "query": "Eataly Caffè Rockefeller Center, 1230 Avenue of the Americas, New York, NY 10020"}
 ]

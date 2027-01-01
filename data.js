@@ -4008,5 +4008,65 @@ const PLACES = [
     "lat": 40.629992,
     "lng": -74.022723,
     "approx": false
+  },
+  {
+    "id": 335,
+    "name": "Abitino's Pizza Rock Center",
+    "cuisine": "New York–Style Pizza",
+    "category": "Pizza",
+    "region": "nyc",
+    "location": "Rockefeller Center, New York City",
+    "mapQuery": "Abitino's Pizza Rock Center, 5 W 51st St, New York, NY 10020",
+    "lat": 40.759679,
+    "lng": -73.977465,
+    "approx": false
+  },
+  {
+    "id": 336,
+    "name": "Aria Hell's Kitchen",
+    "cuisine": "Italian / Wine Bar",
+    "category": "Restaurant",
+    "region": "nyc",
+    "location": "Hell's Kitchen, New York City",
+    "mapQuery": "Aria Hell's Kitchen, 369 W 51st St, New York, NY 10019",
+    "lat": 40.764083,
+    "lng": -73.988161,
+    "approx": false
+  },
+  {
+    "id": 337,
+    "name": "BK JANI",
+    "cuisine": "Pakistani-Inspired Halal Burgers",
+    "category": "Fast Casual",
+    "region": "nyc",
+    "location": "DeKalb Market Hall, Downtown Brooklyn",
+    "mapQuery": "BK JANI, DeKalb Market Hall, 445 Albee Square West, Brooklyn, NY 11201",
+    "lat": 40.690797,
+    "lng": -73.983187,
+    "approx": true
+  },
+  {
+    "id": 338,
+    "name": "Moritz",
+    "cuisine": "German & Austrian Street Food / Fries",
+    "category": "Street Food",
+    "region": "nyc",
+    "location": "DeKalb Market Hall, Downtown Brooklyn",
+    "mapQuery": "Moritz, DeKalb Market Hall, 445 Albee Square West, Brooklyn, NY 11201",
+    "lat": 40.690727,
+    "lng": -73.982927,
+    "approx": true
+  },
+  {
+    "id": 339,
+    "name": "Eataly Caffè Rockefeller Center",
+    "cuisine": "Italian Coffee & Pastries",
+    "category": "Cafe",
+    "region": "nyc",
+    "location": "Rockefeller Center, New York City",
+    "mapQuery": "Eataly Caffè Rockefeller Center, 1230 Avenue of the Americas, New York, NY 10020",
+    "lat": 40.758778,
+    "lng": -73.980934,
+    "approx": false
   }
 ];

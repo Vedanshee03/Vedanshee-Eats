@@ -257,6 +257,13 @@ MANUAL = {
     333: (40.742351, -73.980346, False),   # Vatan - 409 3rd Ave
     334: (40.682089, -73.993799, False),   # The Scion Project - 288 Smith St
     335: (40.629992, -74.022723, False),   # Gino's Restaurant - 7414 5th Ave, Bay Ridge
+    336: (40.759679, -73.977465, False),   # Abitino's Pizza Rock Center - 5 W 51st St
+    337: (40.764083, -73.988161, False),   # Aria Hell's Kitchen - 369 W 51st St
+    # DeKalb Market Hall anchor: (40.690762, -73.983057). Spread the two
+    # approximate stall pins slightly so they can be selected at street zoom.
+    338: (40.690797, -73.983187, True),    # BK JANI - DeKalb Market Hall
+    339: (40.690727, -73.982927, True),    # Moritz - DeKalb Market Hall
+    340: (40.758778, -73.980934, False),   # Eataly Caffè Rockefeller Center - 1230 6th Ave
 }
 
 GOOGLE_QUERIES = {
@@ -318,6 +325,11 @@ GOOGLE_QUERIES = {
     333: "Vatan, 409 3rd Ave, New York, NY 10016",
     334: "The Scion Project, 288 Smith St, Brooklyn, NY 11231",
     335: "Gino's Restaurant, 7414 5th Ave, Brooklyn, NY 11209",
+    336: "Abitino's Pizza Rock Center, 5 W 51st St, New York, NY 10020",
+    337: "Aria Hell's Kitchen, 369 W 51st St, New York, NY 10019",
+    338: "BK JANI, DeKalb Market Hall, 445 Albee Square West, Brooklyn, NY 11201",
+    339: "Moritz, DeKalb Market Hall, 445 Albee Square West, Brooklyn, NY 11201",
+    340: "Eataly Caffè Rockefeller Center, 1230 Avenue of the Americas, New York, NY 10020",
 }
 
 with open("geocoded.json") as f:
